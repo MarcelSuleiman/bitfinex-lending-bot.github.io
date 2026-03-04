@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Primary -->
+  <title>Bitfinex Lending Bot — Automated Crypto Funding | SelfDrive</title>
+  <meta name="description" content="Open-source Bitfinex lending bot written in Python. Automatically places funding offers at optimal market rates 24/7. Supports FRR, WALL detection, and Cascade strategies. The best replacement for discontinued Bitfinex Lending Pro." />
+  <meta name="keywords" content="bitfinex lending bot, bitfinex funding bot, crypto lending automation, bitfinex margin funding, python trading bot, passive crypto income, FRR bot, bitfinex automated lending, bitfinex lending pro replacement" />
+  <meta name="author" content="Marcel Suleiman" />
+  <link rel="canonical" href="https://marcelsuleiman.github.io/SelfDriveFinancialResources/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bitfinex Lending Bot — Automated Crypto Funding" />
+  <meta property="og:description" content="Python bot that replaces Bitfinex Lending Pro. Places optimal funding offers 24/7 using FRR, WALL detection, and Cascade strategies." />
+  <meta property="og:url" content="https://marcelsuleiman.github.io/SelfDriveFinancialResources/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bitfinex Lending Bot — Automated Crypto Funding" />
+  <meta name="twitter:description" content="Open-source Python bot for automated Bitfinex margin funding. FRR, WALL detection, Cascade strategies." />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "SelfDrive Bitfinex Lending Bot",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Linux, Windows, macOS",
+    "programmingLanguage": "Python",
+    "codeRepository": "https://github.com/MarcelSuleiman/SelfDriveFinancialResources",
+    "description": "Automated Bitfinex lending bot that places funding offers at optimal market rates using FRR, WALL detection, and Cascade strategies.",
+    "author": { "@type": "Person", "name": "Marcel Suleiman" },
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <span class="logo-icon">⚡</span>
+      <span class="logo-text">SelfDrive<span class="logo-accent">Bot</span></span>
+    </div>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#strategies">Strategies</a>
+      <a href="#tech">Tech stack</a>
+      <a href="https://github.com/MarcelSuleiman/SelfDriveFinancialResources" target="_blank" class="btn btn-sm">GitHub →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-bg"></div>
+  <div class="container">
+    <div class="badge">Open Source &nbsp;·&nbsp; Python 3.10+</div>
+    <h1 class="hero-title">
+      Automate Your<br/>
+      <span class="gradient-text">Bitfinex Lending</span>
+    </h1>
+    <p class="hero-subtitle">
+      The open-source <strong>Bitfinex lending bot</strong> that replaced the discontinued <strong>Lending Pro</strong>.
+      Places funding offers at optimal rates 24/7 — using FRR tracking, WALL detection,
+      and Cascade strategies to maximise your passive crypto income.
+    </p>
+    <div class="hero-cta">
+      <a href="https://github.com/MarcelSuleiman/SelfDriveFinancialResources" target="_blank" class="btn btn-primary">⭐ Star on GitHub</a>
+      <a href="#how-it-works" class="btn btn-ghost">See how it works ↓</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-value">5 min</span>
+        <span class="stat-label">Refresh cycle</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">24 / 7</span>
+        <span class="stat-label">Automated</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">3</span>
+        <span class="stat-label">Rate strategies</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">0 %</span>
+        <span class="stat-label">Withdrawal risk</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ALERT BAR -->
+<section class="alert-bar">
+  <div class="container">
+    <p>
+      <strong>Bitfinex shut down Lending Pro?</strong>
+      SelfDrive Bot is the community answer — same automation, full control, open source.
+    </p>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Features</span>
+      <h2>Everything you need for passive funding income</h2>
+      <p>A production-grade bot with clean architecture, type safety, and real-world strategies.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card feature-card--highlight">
+        <div class="feature-icon">📊</div>
+        <h3>WALL Detection</h3>
+        <p>Identifies large liquidity walls in the order book and undercuts them for <strong>higher rates</strong> while ensuring fast fill — a feature most bots lack entirely.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌊</div>
+        <h3>Cascade Strategy</h3>
+        <p>Splits your balance into N offers at staggered rates. Maximises partial fills during low-rate periods and captures the full spread during high-rate spikes.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📈</div>
+        <h3>FRR Tracking</h3>
+        <p>Follows Bitfinex's Flash Return Rate automatically. Your offers stay competitive without manual intervention, always near the market rate.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⏱️</div>
+        <h3>Smart Period Selection</h3>
+        <p>Automatically switches between 2-day and 30-day loan periods based on configurable rate thresholds — maximises compounding when rates are high.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔄</div>
+        <h3>Auto-Cancellation</h3>
+        <p>Stale offers older than 4 hours are cancelled and re-evaluated against current market conditions. No manual cleanup needed.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💰</div>
+        <h3>P&amp;L Reporting</h3>
+        <p>Monthly earnings summary on every startup. Queries your Bitfinex ledger for interest payments and displays your actual income — not estimates.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔐</div>
+        <h3>Minimal API Permissions</h3>
+        <p>Requires only <code>Margin Funding</code> permission. Cannot withdraw, trade, or move funds. Your capital stays safe even if the API key is exposed.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🪙</div>
+        <h3>Multi-Currency</h3>
+        <p>Supports USD, USDT, and LTC funding wallets out of the box. Configurable via environment variables — no code changes needed.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📝</div>
+        <h3>Structured Logging</h3>
+        <p>Rotating log files (5 MB, 5 backups) with timestamped entries. Monitor every offer placement, cancellation, and API error without noise.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section section--dark" id="how-it-works">
+  <div class="container">
+    <div class="section-header section-header--light">
+      <span class="section-tag">How it works</span>
+      <h2>Fully automated, every 5 minutes</h2>
+      <p>A deterministic loop that keeps your capital working around the clock.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-number">01</div>
+        <div class="timeline-content">
+          <h3>Check wallet balance</h3>
+          <p>Queries your Bitfinex funding wallet for available USDT / USD / LTC balance not already placed in an offer.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-number">02</div>
+        <div class="timeline-content">
+          <h3>Cancel stale offers</h3>
+          <p>Any open offer older than 4 hours is automatically cancelled. Stale offers mean missed rate opportunities.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-number">03</div>
+        <div class="timeline-content">
+          <h3>Analyse the order book</h3>
+          <p>Fetches the live funding order book. Calculates FRR, detects WALL positions, and determines the optimal rate for your chosen strategy.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-number">04</div>
+        <div class="timeline-content">
+          <h3>Place new offers</h3>
+          <p>Submits offers at the calculated rate. Single strategy places one offer; Cascade splits balance into multiple staggered offers.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-number">05</div>
+        <div class="timeline-content">
+          <h3>Sleep &amp; repeat</h3>
+          <p>Waits 5 minutes, then starts again from step 1 — daemon mode runs indefinitely until you stop it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRATEGIES -->
+<section class="section" id="strategies">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Strategies</span>
+      <h2>Three rate strategies, two offer modes</h2>
+      <p>Mix and match to fit your risk tolerance and balance size.</p>
+    </div>
+    <div class="strategies-grid">
+      <div class="strategy-card">
+        <div class="strategy-header">
+          <span class="strategy-badge strategy-badge--blue">Rate Strategy</span>
+          <h3>FRR — Flash Return Rate</h3>
+        </div>
+        <p>Follows Bitfinex's published Flash Return Rate. Best for passive, hands-off lending. Guaranteed competitive positioning without order book analysis.</p>
+        <div class="strategy-code"><code>RATE_STRATEGY=frr</code></div>
+        <ul class="strategy-pros">
+          <li>✓ Always near market rate</li>
+          <li>✓ Simplest configuration</li>
+          <li>✓ Reliable fills</li>
+        </ul>
+      </div>
+      <div class="strategy-card strategy-card--featured">
+        <div class="strategy-header">
+          <span class="strategy-badge strategy-badge--green">Rate Strategy · Recommended</span>
+          <h3>WALL — Liquidity Wall Detection</h3>
+        </div>
+        <p>Scans the order book for large liquidity walls. Places offers just below the wall to capture higher rates while guaranteeing fast fill ahead of the wall.</p>
+        <div class="strategy-code"><code>RATE_STRATEGY=wall</code></div>
+        <ul class="strategy-pros">
+          <li>✓ Higher rates than FRR</li>
+          <li>✓ Fast fill guarantee</li>
+          <li>✓ Unique to SelfDrive Bot</li>
+        </ul>
+      </div>
+      <div class="strategy-card">
+        <div class="strategy-header">
+          <span class="strategy-badge strategy-badge--purple">Offer Mode</span>
+          <h3>Cascade — Staggered Offers</h3>
+        </div>
+        <p>Splits your total balance into N equal offers at decreasing rate steps. Maximises partial fills during low-rate periods and captures the spread when rates spike.</p>
+        <div class="strategy-code"><code>OFFER_STRATEGY=cascade<br/>CASCADE_LEVELS=3<br/>CASCADE_STEP=2</code></div>
+        <ul class="strategy-pros">
+          <li>✓ Partial fill protection</li>
+          <li>✓ Spreads risk across rates</li>
+          <li>✓ Better for large balances</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cascade-example">
+      <h4>Cascade example — $900 balance, 3 levels, step 2 bps, direction: down</h4>
+      <div class="cascade-bars">
+        <div class="cascade-bar">
+          <div class="bar-label">Offer 1</div>
+          <div class="bar-fill bar-fill--1">$300 @ 0.045%</div>
+        </div>
+        <div class="cascade-bar">
+          <div class="bar-label">Offer 2</div>
+          <div class="bar-fill bar-fill--2">$300 @ 0.043%</div>
+        </div>
+        <div class="cascade-bar">
+          <div class="bar-label">Offer 3</div>
+          <div class="bar-fill bar-fill--3">$300 @ 0.041%</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section class="section section--dark" id="tech">
+  <div class="container">
+    <div class="section-header section-header--light">
+      <span class="section-tag">Tech Stack</span>
+      <h2>Built for reliability and maintainability</h2>
+      <p>Clean Python architecture with type safety and Pydantic v2 validation throughout.</p>
+    </div>
+    <div class="tech-grid">
+      <div class="tech-card">
+        <div class="tech-icon">🐍</div>
+        <div class="tech-name">Python 3.10+</div>
+        <div class="tech-desc">Modern Python with full type annotations</div>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">🔷</div>
+        <div class="tech-name">Pydantic v2</div>
+        <div class="tech-desc">Runtime validation for all API responses</div>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">🌐</div>
+        <div class="tech-name">Requests</div>
+        <div class="tech-desc">HTTP client for Bitfinex REST API</div>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">🔧</div>
+        <div class="tech-name">python-dotenv</div>
+        <div class="tech-desc">Secure config via environment variables</div>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">📋</div>
+        <div class="tech-name">Rotating Logs</div>
+        <div class="tech-desc">5 MB log files, 5 backups, structured output</div>
+      </div>
+      <div class="tech-card">
+        <div class="tech-icon">🏗️</div>
+        <div class="tech-name">Service Layer</div>
+        <div class="tech-desc">Modular API parsers, clean separation of concerns</div>
+      </div>
+    </div>
+
+    <div class="arch-block">
+      <h4>Architecture overview</h4>
+      <pre class="arch-tree"><code>main.py              ← Entry point, daemon loop
+├── strategies.py    ← set_best_rate() / cascade()
+├── utils.py         ← get_frr() / get_wall()
+├── models.py        ← Pydantic v2 data models
+├── config.py        ← Env var validation
+├── input_parser.py  ← CLI arguments
+├── logger.py        ← Rotating log setup
+└── services/
+    ├── active_funding_service.py
+    ├── submitted_funding_service.py
+    ├── funding_credit_history_service.py
+    └── ticker_object.py</code></pre>
+    </div>
+  </div>
+</section>
+
+<!-- QUICKSTART -->
+<section class="section" id="quickstart">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Quickstart</span>
+      <h2>Up and running in 3 steps</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <h3>Clone &amp; install</h3>
+          <pre><code>git clone https://github.com/MarcelSuleiman/SelfDriveFinancialResources.git
+cd SelfDriveFinancialResources
+pip install -r requirements.txt</code></pre>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <h3>Configure</h3>
+          <pre><code>cp secrets_template.env secrets.env
+# Add your Bitfinex API key (Margin Funding permission only)
+# Set CURRENCY, RATE_STRATEGY, OFFER_STRATEGY in setup.env</code></pre>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <h3>Run</h3>
+          <pre><code># Daemon mode (runs every 5 min)
+python main.py --daemon
+
+# Single execution
+python main.py</code></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECURITY -->
+<section class="section section--accent">
+  <div class="container">
+    <div class="security-block">
+      <div class="security-icon">🛡️</div>
+      <div class="security-content">
+        <h2>Designed with security in mind</h2>
+        <p>
+          The bot only requires <strong>Margin Funding</strong> permission on your Bitfinex API key.
+          It <em>cannot</em> withdraw funds, place trades, or transfer balances.
+          Even in the worst case — a leaked API key — your capital remains safe.
+        </p>
+        <div class="security-pills">
+          <span class="pill pill--green">✓ No Withdraw permission</span>
+          <span class="pill pill--green">✓ No Trade permission</span>
+          <span class="pill pill--green">✓ No Transfer permission</span>
+          <span class="pill pill--green">✓ Open source — audit the code</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section cta-section">
+  <div class="container">
+    <h2>Start earning passive income today</h2>
+    <p>Open source. Free forever. Your funds, your control.</p>
+    <div class="hero-cta">
+      <a href="https://github.com/MarcelSuleiman/SelfDriveFinancialResources" target="_blank" class="btn btn-primary btn--large">⭐ Star on GitHub</a>
+      <a href="https://github.com/MarcelSuleiman/SelfDriveFinancialResources/issues" target="_blank" class="btn btn-ghost btn--large">Report an issue</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">SelfDrive<span class="logo-accent">Bot</span></span>
+        <p>Automated Bitfinex lending bot. Open source, free to use.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Project</h4>
+          <a href="https://github.com/MarcelSuleiman/SelfDriveFinancialResources" target="_blank">GitHub Repository</a>
+          <a href="https://github.com/MarcelSuleiman/SelfDriveFinancialResources/issues" target="_blank">Issues</a>
+          <a href="https://github.com/MarcelSuleiman/SelfDriveFinancialResources/blob/main/README.md" target="_blank">Documentation</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="https://docs.bitfinex.com/" target="_blank">Bitfinex API Docs</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>MIT License · Built by <a href="https://github.com/MarcelSuleiman" target="_blank">Marcel Suleiman</a></p>
+      <p class="disclaimer">This software is for educational purposes. Always do your own research. Crypto lending carries financial risk.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
